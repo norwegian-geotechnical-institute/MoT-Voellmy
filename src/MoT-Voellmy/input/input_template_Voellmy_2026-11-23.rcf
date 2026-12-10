@@ -8,13 +8,13 @@ Run name                                Flateyri RA 2, Run 5
 #
 # File names
 #
-Grid filename                           /data/Models/MoT/Tests/Flateyri/RA0002_dem.asc
-Release depth filename                  /data/Models/MoT/Tests/Flateyri/RA0002_nf_h.asc
+Grid filename                           /data/Models/MoT/tests/Flateyri/RA0002_dem.asc
+Release depth filename                  /data/Models/MoT/tests/Flateyri/RA0002_nf_h.asc
 Tree number density filename            -
 Tree diameter filename                  -
 Start velocity u filename               -
 Start velocity v filename               -
-Output filename root                    /data/Models/MoT/Tests/Flateyri/Run_05/05
+Output filename root                    /data/Models/MoT/tests/Flateyri/Run_05/05
 Output format                           ESRI_ASCII_Grid
 #
 # Physical parameters

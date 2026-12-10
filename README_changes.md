@@ -21,7 +21,7 @@ For a more detailed account, see the separate file [README_v2026-11-23.md](Docum
 
 ### Changes from v2026-04-20 to v2026-05-04
 
-* Fixed bug in the entrainment model `AvaFrame`: Entrainment (or comminution energy is to be read from file, not from number `Erosion coefficient` (in function read_command_file).
+* Fixed bug in the entrainment model `AvaFrame`: Entrainment (or comminution) energy is to be read from file, not from number `Erosion coefficient` (in function read_command_file).
 * Validity check of specific comminution energy (entire raster) in function read_init corrected.
 * Documentation adjusted to new version
 * Additional RCF for Flateyri avalanche, showcasing the `AvaFrame` entrainment formula

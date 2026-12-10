@@ -1,0 +1,8 @@
+# File:                 tabBeta_10_0.5_1.5_0.50.txt        
+# PDF type:             Beta
+# Mean:                 1.0
+# Lower limit:          0.500
+# Upper limit:          1.500
+# Standard deviation:   0.500
+# CDF interval:         uniform
+# Number of entries:    11

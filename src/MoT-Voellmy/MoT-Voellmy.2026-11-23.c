@@ -2984,7 +2984,7 @@ void read_command_file(char *ifn)
   lest += fscanf(ifp, "Initial CFL number (-) %lf\n", &cfl);
   printf("%2d  CFL             = %5.3f\n", lest, cfl);
 
-  n_items = (ifv >= 5 ? 47 : (ifv >= 3 ? 46 : (ifv == 2 ? 45 : 41)));
+  n_items = (ifv == 5 ? 47 : (ifv >= 3 ? 46 : (ifv == 2 ? 45 : 41)));
   fclose(ifp);
   if (lest != n_items) {
      printf("   %d items read instead of %d. STOP!\n\n", lest, n_items);

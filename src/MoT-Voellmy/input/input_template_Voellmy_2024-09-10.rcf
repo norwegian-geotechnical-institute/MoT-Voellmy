@@ -8,15 +8,15 @@ Run name                                Flateyri RA 2, Run 3
 #
 # File names
 #
-Grid filename                           /data/Models/MoT/Tests/Flateyri/RA0002_dem.asc
-Release depth filename                  /data/Models/MoT/Tests/Flateyri/RA0002_nf_h.asc
+Grid filename                           /data/Models/MoT/tests/Flateyri/RA0002_dem.asc
+Release depth filename                  /data/Models/MoT/tests/Flateyri/RA0002_nf_h.asc
 Bed depth filename                      -
 Bed shear strength filename             -
 Forest density filename                 -
 Tree diameter filename                  -
 Start velocity u filename               -
 Start velocity v filename               -
-Output filename root                    /data/Models/MoT/Tests/Flateyri/Run_03/03
+Output filename root                    /data/Models/MoT/tests/Flateyri/Run_03/03
 Output format                           ESRI_ASCII_Grid
 #
 # Physical parameters
@@ -29,7 +29,7 @@ Rheology                                Voellmy
 Parameters                              constant
 Dry-friction coefficient         (-)    0.40
 Turbulent drag coefficient       (-)    0.001
-Effective drag height            (m)    3.0
+Effective drag height            (m)    0.0
 Centrifugal effects                     no
 Passive earth-pressure coeff.    (-)    1.0
 #
@@ -47,12 +47,12 @@ Evolving geometry                       no
 #
 # Numerical parameters
 #
-Simulation time                  (s)    180.0
+Simulation time                  (s)    240.0
 Minimum time step                (s)    0.001
 Maximum time step                (s)    0.2
 Output interval                  (s)    1.0
 Write velocity vectors                  no
-Write maximum pressure                  yes
+Write maximum pressure                  no
 Write instant. pressure                 no
 Minimum flow depth               (m)    0.01
 Minimum speed                  (m/s)    0.01

@@ -1,3 +1,7 @@
+# OS files
+.access^
+.attribute^
+
 # Prerequisites
 *.d
 
@@ -6,6 +10,7 @@
 *.ko
 *.obj
 *.elf
+*.d
 
 # Linker output
 *.ilk
@@ -29,6 +34,7 @@
 *.dylib
 
 # Executables
+# *.exe
 *.out
 *.app
 *.i*86
@@ -50,8 +56,13 @@ Module.symvers
 Mkfile.old
 dkms.conf
 
-# Old versions
-v2025*/*
-
-# Mac extras
+# MacOS
 *.DS_Store
+
+# Test cases with potential license issues
+Tests/*
+! Tests/2023_ISeeSnow/
+! Tests/Simple_configurations/
+! Tests/Flateyri/
+# Obsolete versions
+Old_versions/
