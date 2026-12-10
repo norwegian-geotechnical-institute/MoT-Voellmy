@@ -5,7 +5,7 @@ This document collects the changes between versions, starting from v2024-09-10.
 
 ### Changes from v2026-05-04 to v2026-11-23
 
-For a more detailed account, see the separate file [README_v2026-11-23.md](Documentation/README_v2026-11-24.md). Many bug fixes were contributed by Callum Tregaskis (NGI)/Copilot. 
+For a more detailed account, see the separate file [README_v2026-11-23.md](docs/README_v2026-11-24.md). Many bug fixes were contributed by Callum Tregaskis (NGI)/Copilot. 
 
 * Cohesion (two formulations: as in AvaFrame's `com1DFA` module or as in RAMMS::AVALANCHE)
 * Perla–Chang–McClung (PCM) friction law
